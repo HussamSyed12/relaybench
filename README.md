@@ -1,7 +1,5 @@
 # RelayBench
 
-> AI-assisted portfolio prototype; uses synthetic examples only.
-
 **A durable webhook delivery queue that demonstrates what happens when the receiver fails.**
 A Python CLI persists events and attempts in SQLite, workers send HMAC-signed HTTP requests, and the demo receiver deliberately returns `503` before accepting the retry. All sample events are synthetic. This is a localhost engineering lab, not a hosted service.
 
